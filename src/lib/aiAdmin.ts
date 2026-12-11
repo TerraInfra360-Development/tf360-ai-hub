@@ -170,6 +170,36 @@ export function getAiDevelopments() {
   >("/v1/admin/ai-developments", "GET");
 }
 
+/* ============ TerraVision learn report (Suraj, 8 Dec 2026; AI Hub, 11 Dec 2026) ============ */
+
+export type TvLearnReport = {
+  days: number;
+  rows: number;
+  title: string;
+  numbers: Record<string, number>;
+  words: { words: string; times: number; said?: string; question?: string }[];
+  unclear: { about: string; question: string; asked: number; answered: number; skipped: number; confused: number; examples: string[] }[];
+  twice: { about: string; question: string; talks: number; times: number }[];
+  noPlan: {
+    reason: string;
+    count: number;
+    examples: string[];
+    rules: { rule: string; times: number }[];
+    designer: { says: string; times: number }[];
+  }[];
+  refused: { reason: string; count: number; examples: string[] }[];
+  left: { about: string; times: number }[];
+  notDrawn: { item: string; times: number }[];
+  markdown: string;
+};
+
+export function getTerraVisionLearnReport(days = 7) {
+  return request<undefined, TvLearnReport>(
+    `/v1/admin/terravision/learn-report?days=${encodeURIComponent(String(days))}`,
+    "GET"
+  );
+}
+
 /* ============ Admins (super-admin only) ============ */
 
 export type AdminRow = {

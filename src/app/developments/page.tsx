@@ -134,9 +134,14 @@ export default function AiDevelopmentsPage() {
             Every AI feature's pulse — and every question its brain asked a human.
           </div>
         </div>
-        <Link href="/" style={{ fontSize: 13, fontWeight: 700, color: "#334155" }}>
-          ← Dashboard
-        </Link>
+        <div style={{ display: "flex", gap: 14, alignItems: "center" }}>
+          <Link href="/developments/terravision" style={{ fontSize: 13, fontWeight: 800, color: "#7c3aed" }}>
+            TerraVision: what to learn →
+          </Link>
+          <Link href="/" style={{ fontSize: 13, fontWeight: 700, color: "#334155" }}>
+            ← Dashboard
+          </Link>
+        </div>
       </div>
 
       {error && (
