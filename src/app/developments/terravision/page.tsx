@@ -153,9 +153,14 @@ export default function TerraVisionLearnPage() {
             From every real talk: what the brain missed, where customers got stuck, and why plans or changes were refused.
           </div>
         </div>
-        <Link href="/developments" style={{ fontSize: 13, fontWeight: 700, color: "#334155" }}>
-          ← AI Developments
-        </Link>
+        <div style={{ display: "flex", gap: 14, alignItems: "center" }}>
+          <Link href="/developments/terravision/learning" style={{ fontSize: 13, fontWeight: 800, color: "#7c3aed" }}>
+            TerraVision learning →
+          </Link>
+          <Link href="/developments" style={{ fontSize: 13, fontWeight: 700, color: "#334155" }}>
+            ← AI Developments
+          </Link>
+        </div>
       </div>
 
       <div style={{ display: "flex", gap: 8, margin: "16px 0", flexWrap: "wrap", alignItems: "center" }}>
